@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/lista.m3u", "destination": "/api/playlist" }
+  ]
+}
