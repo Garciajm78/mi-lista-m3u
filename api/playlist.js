@@ -2,7 +2,10 @@ export default async function handler(req, res) {
   const urls = [
     process.env.URL_GITHUB,
     process.env.URL_CL,
-    process.env.URL_COLECCION
+    process.env.URL_COLECCION,
+    process.env.URL_PELIS,
+    process.env.URL_COLIST,
+    process.env.URL_PEVARIOS
   ].filter(Boolean);
 
   try {
