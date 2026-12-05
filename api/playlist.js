@@ -1,50 +1,17 @@
 export default async function handler(req, res) {
-  const fuentes = [
-    { url: process.env.URL_GITHUB, grupo: null },
-    { url: process.env.URL_CL, grupo: null },
-    { url: process.env.URL_COLECCION, grupo: null },
-    { url: process.env.URL_EXTRA_1, grupo: 'Extra 1' },
-    { url: process.env.URL_EXTRA_2, grupo: 'Extra 2' }
-  ].filter(f => f.url);
+  const urls = [
+    process.env.URL_GITHUB,
+    process.env.URL_CL,
+    process.env.URL_COLECCION
+  ].filter(Boolean);
 
   try {
     const listas = await Promise.all(
-      fuentes.map(async ({ url, grupo }) => {
-        const controller = new AbortController();
-        const timeout = setTimeout(() => controller.abort(), 15000);
-        try {
-          const respuesta = await fetch(url, {
-            signal: controller.signal,
-            headers: {
-              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
-              'Accept': '*/*'
-            }
-          });
-          clearTimeout(timeout);
-          if (!respuesta.ok) return '';
-          let texto = await respuesta.text();
-          texto = texto.replace(/^#EXTM3U.*\r?\n?/i, '').trim();
-
-          if (grupo) {
-            texto = texto
-              .split(/\r?\n/)
-              .map(linea => {
-                let l = linea.trim();
-                if (!l.startsWith('#EXTINF')) return l;
-                const ultimoExtinf = l.lastIndexOf('#EXTINF');
-                if (ultimoExtinf > 0) l = l.slice(ultimoExtinf);
-                if (/group-title="[^"]*"/i.test(l)) {
-                  return l.replace(/group-title="[^"]*"/i, `group-title="${grupo}"`);
-                }
-                return l.replace(',', ` group-title="${grupo}",`);
-              })
-              .join('\n');
-          }
-          return texto;
-        } catch {
-          clearTimeout(timeout);
-          return '';
-        }
+      urls.map(async (url) => {
+        const respuesta = await fetch(url);
+        if (!respuesta.ok) return '';
+        let texto = await respuesta.text();
+        return texto.replace(/^#EXTM3U.*\r?\n?/i, '').trim();
       })
     );
 
