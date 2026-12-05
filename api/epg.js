@@ -10,7 +10,9 @@ export default async function handler(req, res) {
   try {
     const epgs = await Promise.all(
       urls.map(async (url) => {
-        const respuesta = await fetch(url);
+        const respuesta = await fetch(url, {
+          headers: { 'User-Agent': 'Mozilla/5.0' }
+        });
         if (!respuesta.ok) return '';
         const buffer = Buffer.from(await respuesta.arrayBuffer());
         let texto = '';
