@@ -1,25 +1,24 @@
 export default async function handler(req, res) {
   const fuentes = [
-    { url: process.env.URL_GITHUB, grupo: null, nombre: null },
-    { url: process.env.URL_CL, grupo: null, nombre: null },
-    { url: process.env.URL_COLECCION, grupo: null, nombre: null },
-    { url: process.env.URL_EXTRA_1, grupo: 'Extras', nombre: 'Canal Extra 1' },
-    { url: process.env.URL_EXTRA_2, grupo: 'Extras', nombre: 'Canal Extra 2' }
+    { url: process.env.URL_GITHUB, grupo: null },
+    { url: process.env.URL_CL, grupo: null },
+    { url: process.env.URL_COLECCION, grupo: null },
+    { url: process.env.URL_EXTRA_1, grupo: 'Extra 1' },
+    { url: process.env.URL_EXTRA_2, grupo: 'Extra 2' }
   ].filter(f => f.url);
 
   try {
     const listas = await Promise.all(
-      fuentes.map(async ({ url, grupo, nombre }) => {
-        if (/\.m3u8(\?|$)/i.test(url)) {
-          return `#EXTINF:-1 group-title="${grupo || 'Extras'}",${nombre || 'Canal Extra'}\n${url}`;
-        }
-
+      fuentes.map(async ({ url, grupo }) => {
         const controller = new AbortController();
-        const timeout = setTimeout(() => controller.abort(), 6000);
+        const timeout = setTimeout(() => controller.abort(), 15000);
         try {
           const respuesta = await fetch(url, {
             signal: controller.signal,
-            headers: { 'User-Agent': 'Mozilla/5.0' }
+            headers: {
+              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+              'Accept': '*/*'
+            }
           });
           clearTimeout(timeout);
           if (!respuesta.ok) return '';
