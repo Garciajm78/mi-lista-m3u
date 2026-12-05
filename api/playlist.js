@@ -1,17 +1,44 @@
 export default async function handler(req, res) {
-  const urls = [
-    process.env.URL_GITHUB,
-    process.env.URL_CL,
-    process.env.URL_COLECCION
-  ].filter(Boolean);
+  const fuentes = [
+    { url: process.env.URL_GITHUB, grupo: null },
+    { url: process.env.URL_CL, grupo: null },
+    { url: process.env.URL_COLECCION, grupo: null },
+    { url: process.env.URL_EXTRA_1, grupo: 'Extra 1' },
+    { url: process.env.URL_EXTRA_2, grupo: 'Extra 2' }
+  ].filter(f => f.url);
 
   try {
     const listas = await Promise.all(
-      urls.map(async (url) => {
-        const respuesta = await fetch(url);
-        if (!respuesta.ok) return '';
-        let texto = await respuesta.text();
-        return texto.replace(/^#EXTM3U.*\r?\n?/i, '').trim();
+      fuentes.map(async ({ url, grupo }) => {
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 4500);
+        try {
+          const respuesta = await fetch(url, {
+            signal: controller.signal,
+            headers: { 'User-Agent': 'Mozilla/5.0' }
+          });
+          clearTimeout(timeout);
+          if (!respuesta.ok) return '';
+          let texto = await respuesta.text();
+          texto = texto.replace(/^#EXTM3U.*\r?\n?/i, '').trim();
+
+          if (grupo) {
+            texto = texto
+              .split(/\r?\n/)
+              .map(linea => {
+                if (!linea.startsWith('#EXTINF')) return linea;
+                if (/group-title="[^"]*"/i.test(linea)) {
+                  return linea.replace(/group-title="[^"]*"/i, `group-title="${grupo}"`);
+                }
+                return linea.replace(',', ` group-title="${grupo}",`);
+              })
+              .join('\n');
+          }
+          return texto;
+        } catch {
+          clearTimeout(timeout);
+          return '';
+        }
       })
     );
 
