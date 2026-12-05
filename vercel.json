@@ -1,5 +1,6 @@
-{
+  {
   "rewrites": [
-    { "source": "/lista.m3u", "destination": "/api/playlist" }
+    { "source": "/lista.m3u", "destination": "/api/playlist" },
+    { "source": "/epg.xml", "destination": "/api/epg" }
   ]
 }
