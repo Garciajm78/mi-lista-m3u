@@ -29,11 +29,14 @@ export default async function handler(req, res) {
             texto = texto
               .split(/\r?\n/)
               .map(linea => {
-                if (!linea.startsWith('#EXTINF')) return linea;
-                if (/group-title="[^"]*"/i.test(linea)) {
-                  return linea.replace(/group-title="[^"]*"/i, `group-title="${grupo}"`);
+                let l = linea.trim();
+                if (!l.startsWith('#EXTINF')) return l;
+                const ultimoExtinf = l.lastIndexOf('#EXTINF');
+                if (ultimoExtinf > 0) l = l.slice(ultimoExtinf);
+                if (/group-title="[^"]*"/i.test(l)) {
+                  return l.replace(/group-title="[^"]*"/i, `group-title="${grupo}"`);
                 }
-                return linea.replace(',', ` group-title="${grupo}",`);
+                return l.replace(',', ` group-title="${grupo}",`);
               })
               .join('\n');
           }
