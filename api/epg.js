@@ -4,7 +4,10 @@ export default async function handler(req, res) {
   const urls = [
     process.env.EPG_GITHUB,
     process.env.EPG_CL,
-    process.env.EPG_COLECCION
+    process.env.EPG_COLECCION,
+    process.env.EPG_PELIS,
+    process.env.EPG_COLIST,
+    process.env.EPG_PEVARIOS
   ].filter(Boolean);
 
   try {
@@ -36,7 +39,7 @@ export default async function handler(req, res) {
       '\n</tv>';
 
     res.setHeader('Content-Type', 'application/xml; charset=utf-8');
-    res.setHeader('Cache-Control', 's-maxage=1800, stale-while-revalidate');
+    res.setHeader('Cache-Control', 'no-cache');
     res.status(200).send(xmlFinal);
   } catch (error) {
     res.status(500).send('<?xml version="1.0" encoding="UTF-8"?><tv></tv>');
