@@ -19,3 +19,5 @@ https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/chunks.m3u8
 https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/chunks.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="V Classic TV" group-title="Clasicos",V Classic TV (Música Retro)
 https://5eaccbab48461.streamlock.net:1936/8076/8076/chunklist_w104440100.m3u8
+#EXTINF:-1 tvg-id="RetroTVPalmares.cr" tvg-name="TV Retro Palmares" group-title="Clasicos",TV Retro Palmares
+https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
