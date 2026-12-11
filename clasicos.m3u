@@ -5,3 +5,5 @@ https://183.giatvcdn.com/ssh101/ssh101/teleclasik/playlist.m3u8
 https://acceso.radiosportstv.online:3102/live/telemascrlive.m3u8
 #EXTINF:-1 tvg-id="Telesistema.cr" tvg-name="Telesistema CR" group-title="Clasicos",Telesistema CR
 https://k20.usastreams.com:8081/telesistema/video.m3u8
+#EXTINF:-1 tvg-id="RED UNO BOLIVIA" tvg-logo="https://i.ibb.co/q1DKLZf/RED-UNO-X-LA-PAZ-HD.jpg" group-title="Bolivia",RED UNO LPZ
+https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
