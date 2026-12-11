@@ -7,3 +7,15 @@ https://acceso.radiosportstv.online:3102/live/telemascrlive.m3u8
 https://k20.usastreams.com:8081/telesistema/video.m3u8
 #EXTINF:-1 tvg-id="RED UNO BOLIVIA" tvg-logo="https://i.ibb.co/q1DKLZf/RED-UNO-X-LA-PAZ-HD.jpg" group-title="Bolivia",RED UNO LPZ
 https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Runtime Espanol" group-title="Clasicos",Runtime Cine y Series
+https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Runtime Accion" group-title="Clasicos",Runtime Acción
+https://run-rt-ac.otteravision.com/run/rt_ac/rt_ac.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Runtime Crimen" group-title="Clasicos",Runtime Crimen
+https://run-rucrl.otteravision.com/run/rucrl/rucrl_720.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Retromagico HD" group-title="Clasicos",Retromágico HD (Series Retro)
+https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/chunks.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Retro Toons HD" group-title="Clasicos",Retro Toons HD (Caricaturas Clásicas)
+https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/chunks.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="V Classic TV" group-title="Clasicos",V Classic TV (Música Retro)
+https://5eaccbab48461.streamlock.net:1936/8076/8076/chunklist_w104440100.m3u8
