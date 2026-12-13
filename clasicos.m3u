@@ -19,7 +19,7 @@ https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/chunks.m3u8
 https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/chunks.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="V Classic TV" tvg-logo="https://i.postimg.cc/ZR2B7x2X/PMHD.jpg" group-title="Clasicos",V Classic TV (Música Retro)
 https://5eaccbab48461.streamlock.net:1936/8076/8076/chunklist_w104440100.m3u8
-#EXTINF:-1 tvg-id="RetroTVPalmares.cr" tvg-name="TV Retro Palmares" tvg-logo="" group-title="Clasicos",TV Retro Palmares
+#EXTINF:-1 tvg-id="RetroTVPalmares.cr" tvg-name="TV Retro Palmares" tvg-logo="https://cdn.m3u.cl/logo/479_Retro_TV_Palmares.png" group-title="Clasicos",TV Retro Palmares
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
 #EXTINF:-1 tvg-id="Eltrece.Ar" tvg-name="eltrece" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="Argentina",eltrece
 https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
