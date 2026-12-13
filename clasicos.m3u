@@ -21,11 +21,13 @@ https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/chunks.m3u8
 https://5eaccbab48461.streamlock.net:1936/8076/8076/chunklist_w104440100.m3u8
 #EXTINF:-1 tvg-id="RetroTVPalmares.cr" tvg-name="TV Retro Palmares" tvg-logo="" group-title="Clasicos",TV Retro Palmares
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
-#EXTINF:-1 tvg-id="Eltrece.Ar" tvg-name="eltrece" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/El_trece_logo_2016.svg/512px-El_trece_logo_2016.svg.png" group-title="Argentina",eltrece
+#EXTINF:-1 tvg-id="Eltrece.Ar" tvg-name="eltrece" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="Argentina",eltrece
 https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1 tvg-id="Telelima.pe" tvg-name="Telelima HD" tvg-logo="https://telelima.pe/img/logo.png" group-title="Peru",Telelima HD
 https://live.telelima.net/web/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Rts.ec" tvg-name="Rts HD" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="Ecuador",Rts HD
+#EXTINF:-1 tvg-id="Rts.ec" tvg-name="RTS HD" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="Ecuador",RTS HD
 https://ddycmnicl95kp.cloudfront.net/live/8v2lejdra382/master.m3u8
 #EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-name="Teleamazonas HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" group-title="Ecuador",Teleamazonas HD
-https://content1.avplayer.com/5b59760c073ef46a2e6b8f13/videos/68f8c731e66f6e6a4603a0a3/jit/2/hls-ts-5s/gcs/a-68f8c7364f18c0db3f04af85/v-68f8c7364f18c0db3f04af83.68f8c7364f18c0db3f04af84.68f8c7364f18c0db3f04af85/s-39d15d4627005607a201/index-f3-v1.m3u8
+https://content1.avplayer.com/5b59760c073ef46a2e6b8f13/videos/68f8c731e66f6e6a4603a0a3/jit/2/hls-ts-5s/gcs/a-68f8c7364f18c0db3f04af85/v-68f8c7364f18c0db3f04af83.68f8c7364f18c0db3f04af84.68f8c7364f18c0db3f04af85/s-39d15d4627005607a201/index-f1-v1.m3u8
+#EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision HD" tvg-logo="https://cdn.m3u.cl/logo/1194_Bolivision.png" group-title="Bolivia",Bolivision HD
+https://d135ohnuotzzyo.cloudfront.net/_token/v1.1797122073.IOjSjdkHHki1TYXnv8xWr-n3AbK7KsWiwhu0VkUg_B8/index.m3u8
