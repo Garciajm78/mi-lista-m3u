@@ -35,3 +35,5 @@ https://d135ohnuotzzyo.cloudfront.net/_token/v1.1797122073.IOjSjdkHHki1TYXnv8xWr
 https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
 #EXTINF:-1 tvg-id="Telecadena7y4.hn" tvg-name="Telecadena 7 y 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Telecadena_7_y_4_logo.png" group-title="Honduras",Telecadena 7 y 4
 https://trinity-lh.akamaihd.net/i/TelevicentroLive2_d@508538/master.m3u8
+#EXTINF:-1 tvg-id="Canal 3 El Super Canal.gt" tvg-name="Canal 3 el Super Canal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Canal3Guatemala%282022Logo%29.webp/1280px-Canal3Guatemala%282022Logo%29.webp.png",Canal 3
+https://ddycmnicl95kp.cloudfront.net/live/i8bocdjcqa5r/master.m3u8
