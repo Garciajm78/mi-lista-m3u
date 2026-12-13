@@ -5,7 +5,7 @@ https://183.giatvcdn.com/ssh101/ssh101/teleclasik/playlist.m3u8
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="Telesistema.cr" tvg-name="Telesistema CR" tvg-logo="" group-title="Clasicos",Telesistema CR
 https://k20.usastreams.com:8081/telesistema/video.m3u8
-#EXTINF:-1 tvg-id="Canal1.cr" tvg-name="Canal 1 Costa Rica" tvg-logo="" group-title="Clasicos",Canal 1 Costa Rica
+#EXTINF:-1 tvg-id="Canal1.cr" tvg-name="Canal 1 Costa Rica" tvg-logo="https://cdn.m3u.cl/logo/1233_Canal_1.png" group-title="Clasicos",Canal 1 Costa Rica
 https://vid.canal1cr.com:3424/multi_live/play.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Runtime Espanol" tvg-logo="https://i.ibb.co/mFDNzHDr/Rup452.jpg" group-title="Clasicos",Runtime Cine y Series
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
