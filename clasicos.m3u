@@ -7,17 +7,17 @@ https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 https://k20.usastreams.com:8081/telesistema/video.m3u8
 #EXTINF:-1 tvg-id="Canal1.cr" tvg-name="Canal 1 Costa Rica" tvg-logo="https://cdn.m3u.cl/logo/1233_Canal_1.png" group-title="Clasicos",Canal 1 Costa Rica
 https://vid.canal1cr.com:3424/multi_live/play.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Runtime Espanol" tvg-logo="https://i.ibb.co/mFDNzHDr/Rup452.jpg" group-title="Clasicos",Runtime Cine y Series
+#EXTINF:-1 tvg-id="" tvg-name="Runtime Espanol" tvg-logo="https://i.ibb.co/mFDNzHDr/Rup452.png" group-title="Clasicos",Runtime Cine y Series
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Runtime Accion" tvg-logo="https://i.ibb.co/mFDNzHDr/Rup452.jpg" group-title="Clasicos",Runtime Acción
+#EXTINF:-1 tvg-id="" tvg-name="Runtime Accion" tvg-logo="https://i.ibb.co/mFDNzHDr/Rup452.png" group-title="Clasicos",Runtime Acción
 https://run-rt-ac.otteravision.com/run/rt_ac/rt_ac.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Runtime Crimen" tvg-logo="https://i.ibb.co/gZ254VNq/Rncr.jpg" group-title="Clasicos",Runtime Crimen
+#EXTINF:-1 tvg-id="" tvg-name="Runtime Crimen" tvg-logo="https://i.ibb.co/gZ254VNq/Rncr.png" group-title="Clasicos",Runtime Crimen
 https://run-rucrl.otteravision.com/run/rucrl/rucrl_720.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Retromagico HD" tvg-logo="https://i.postimg.cc/QxdxvYcB/RETRO-MAGICO-HD.jpg" group-title="Clasicos",Retromágico HD (Series Retro)
+#EXTINF:-1 tvg-id="" tvg-name="Retromagico HD" tvg-logo="https://i.postimg.cc/QxdxvYcB/RETRO-MAGICO-HD.png" group-title="Clasicos",Retromágico HD (Series Retro)
 https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Retro Toons HD" tvg-logo="https://i.ibb.co/r2CqRXKR/Crtoonc11.jpg" group-title="Clasicos",Retro Toons HD (Caricaturas Clásicas)
+#EXTINF:-1 tvg-id="" tvg-name="Retro Toons HD" tvg-logo="https://i.ibb.co/r2CqRXKR/Crtoonc11.png" group-title="Clasicos",Retro Toons HD (Caricaturas Clásicas)
 https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="V Classic TV" tvg-logo="https://i.postimg.cc/ZR2B7x2X/PMHD.jpg" group-title="Clasicos",V Classic TV (Música Retro)
+#EXTINF:-1 tvg-id="" tvg-name="V Classic TV" tvg-logo="https://i.postimg.cc/ZR2B7x2X/PMHD.png" group-title="Clasicos",V Classic TV (Música Retro)
 https://5eaccbab48461.streamlock.net:1936/8076/8076/chunklist_w104440100.m3u8
 #EXTINF:-1 tvg-id="RetroTVPalmares.cr" tvg-name="TV Retro Palmares" tvg-logo="https://cdn.m3u.cl/logo/479_Retro_TV_Palmares.png" group-title="Clasicos",TV Retro Palmares
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
