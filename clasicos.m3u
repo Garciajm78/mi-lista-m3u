@@ -23,7 +23,7 @@ https://5eaccbab48461.streamlock.net:1936/8076/8076/chunklist_w104440100.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
 #EXTINF:-1 tvg-id="Eltrece.Ar" tvg-name="eltrece" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="Argentina",eltrece
 https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1 tvg-id="Telelima.pe" tvg-name="Telelima HD" tvg-logo="https://raw.githubusercontent.com/Garciajm78/mi-lista-m3u/main/logos/Telelima.png" group-title="Peru",Telelima HD
+#EXTINF:-1 tvg-id="Telelima.pe" tvg-name="Telelima HD" tvg-logo="https://telelima.pe/img/logo.png" group-title="Peru",Telelima HD
 https://live.telelima.net/web/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Rts.ec" tvg-name="RTS HD" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="Ecuador",RTS HD
 https://ddycmnicl95kp.cloudfront.net/live/8v2lejdra382/master.m3u8
