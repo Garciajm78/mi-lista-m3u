@@ -47,7 +47,7 @@ http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464911
 https://www.redpat.tv:8000/play/12/index.m3u8
 #EXTINF:-1 tvg-id="CADENAA" tvg-logo="https://i.ibb.co/d664F5t/CADENA-A-HD.jpg" group-title="Bolivia",CADENA A HD
 https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8
-#EXTINF:-1 tvg-id="Canal 11.cr" tvg-name="Canal 11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Repretel_11_logo.png/960px-Repretel_11_logo.png" group-title="Costa Rica",Canal 11 HD
+#EXTINF:-1 tvg-id="Canal 11.cr" tvg-name="Canal 11" tvg-logo="https://cdn.m3u.cl/logo/1060_Canal_11.png" group-title="Costa Rica",Canal 11 HD
 https://d2h2wh04y3aqtb.cloudfront.net/hls/ez84cni2g3hk/index.m3u8
 #EXTINF:-1 tvg-id="Teletica.cr" tvg-name="Teletica" tvg-logo="https://teletica.dev/Files/Sizes/2024/4/5/teletica7_717404571_380x260.png" group-title="Costa Rica",Teletica HD
 https://cdn01.teletica.com/TeleticaLiveStream/Stream/playlist_dvr.m3u8
