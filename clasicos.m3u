@@ -59,3 +59,5 @@ https://d1w7xnf525t4l4.cloudfront.net/3_6/index.m3u8
 https://mist01.homestream.fun/hls/tlmas904/0_1/index.m3u8
 #EXTINF:-1 tvg-id="TeleRed.cr" tvg-name="TeleRed" tvg-logo="https://i.imgur.com/cIvfnsa.jpg" group-title="Clasicos",TeleRed
 https://k20.usastreams.com:8081/telered/index.m3u8
+#EXTINF:-1 tvg-id="La Tele.py" tvg-name="La Tele" tvg-logo="" group-title="Paraguay",La Tele HD
+https://rds3tf.desdeparaguay.net/latele/latele_int_baja/playlist.m3u8?k=0f8b445e227d12c1898e9139c7e08eb1457d9eda31923c6aed6257fbb4e0ab87&exp=1797399461
