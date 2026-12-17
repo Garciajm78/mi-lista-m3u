@@ -61,5 +61,5 @@ https://mist01.homestream.fun/hls/tlmas904/0_1/index.m3u8
 https://k20.usastreams.com:8081/telered/index.m3u8
 #EXTINF:-1 tvg-id="Tc.ec" tvg-name="Tc" tvg-logo="https://i.imgur.com/okK02EN.png" group-title="Ecuador",TC HD
 https://stream.quenta.online/tc/tv.m3u8
-#EXTINF:-1 tvg-id="Telefuturo.py" tvg-name="Telefuturo" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo HD
-https://library-getafix.fireclip.tv/56e2d24bfdcf13ab4a321867/live/live_1.m3u8
+#EXTINF:-1 tvg-id="Las estrellas.mx" tvg-name="Las estrellas" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="Mexico",Las estrellas HD
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_4.m3u8
