@@ -50,7 +50,7 @@ https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m
 #EXTINF:-1 tvg-id="Canal 11.cr" tvg-name="Canal 11" tvg-logo="https://cdn.m3u.cl/logo/1060_Canal_11.png" group-title="Costa Rica",Canal 11 HD
 https://d2h2wh04y3aqtb.cloudfront.net/hls/ez84cni2g3hk/index.m3u8
 #EXTINF:-1 tvg-id="Teletica.cr" tvg-name="Teletica" tvg-logo="https://teletica.dev/Files/Sizes/2024/4/5/teletica7_717404571_380x260.png" group-title="Costa Rica",Teletica HD
-https://cdn01.teletica.com/TeleticaLiveStream/Stream/playlist_dvr.m3u8
+https://acceso.mediosdecostarica.com:3483/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="Canal 6.cr" tvg-name="Canal 6" tvg-logo="https://i.imgur.com/nfKJftW.png" group-title="Costa Rica",Canal 6 HD
 https://d2h2wh04y3aqtb.cloudfront.net/hls/w0wu3g4t42xb/index.m3u8
 #EXTINF:-1 tvg-id="Canal 4.cr" tvg-name="Canal 4" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="Costa Rica",Canal 4 HD
