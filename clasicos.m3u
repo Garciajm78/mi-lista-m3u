@@ -28,7 +28,7 @@ https://live.telelima.net/web/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Rts.ec" tvg-name="RTS HD" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="Ecuador",RTS HD
 https://ddycmnicl95kp.cloudfront.net/live/8v2lejdra382/master.m3u8
 #EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-name="Teleamazonas HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" group-title="Ecuador",Teleamazonas HD
-https://content1.avplayer.com/5b59760c073ef46a2e6b8f13/videos/68f8c731e66f6e6a4603a0a3/jit/2/hls-ts-5s/gcs/a-68f8c7364f18c0db3f04af85/v-68f8c7364f18c0db3f04af83.68f8c7364f18c0db3f04af84.68f8c7364f18c0db3f04af85/s-39d15d4627005607a201/index-f1-v1.m3u8
+https://quenta.online/tv-live/teleamazonas/index.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision HD" tvg-logo="https://cdn.m3u.cl/logo/1194_Bolivision.png" group-title="Bolivia",Bolivision HD
 http://190.181.61.93:8000/play/a00j/index.m3u8
 #EXTINF:-1 tvg-id="Canal5ElLider.hn" tvg-name="Canal 5 El Lider" tvg-logo="https://imagenes.gatotv.com/logos/canales/5_el_lider_honduras.png" group-title="Honduras",Canal 5 El Líder
@@ -59,7 +59,7 @@ https://d1w7xnf525t4l4.cloudfront.net/3_6/index.m3u8
 https://mist01.homestream.fun/hls/tlmas904/0_1/index.m3u8
 #EXTINF:-1 tvg-id="TeleRed.cr" tvg-name="TeleRed" tvg-logo="https://i.imgur.com/cIvfnsa.jpg" group-title="Clasicos",TeleRed
 https://k20.usastreams.com:8081/telered/index.m3u8
-#EXTINF:-1 tvg-id="Latele.py" tvg-name="Latele" tvg-logo="https://i.imgur.com/Qcf6Qev.png" group-title="Paraguay",Latele HD
-https://rds3tf.desdeparaguay.net/latele/latele_int_baja/playlist.m3u8?k=0f8b445e227d12c1898e9139c7e08eb1457d9eda31923c6aed6257fbb4e0ab87&exp=1797399461
+#EXTINF:-1 tvg-id="Tc.ec" tvg-name="Tc" tvg-logo="https://i.imgur.com/okK02EN.png" group-title="Ecuador",Tc HD
+https://stream.quenta.online/tc/tv.m3u8
 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-name="Telefuturo" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo HD
 https://library-getafix.fireclip.tv/56e2d24bfdcf13ab4a321867/live/live_1.m3u8
