@@ -69,3 +69,5 @@ https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/chunklist_w878297441.
 http://181.225.96.102:8000/play/a09d/index.m3u8
 #EXTINF:-1 tvg-id="Caracol hd2.co" tvg-name="Caracol hd2" tvg-logo="https://i.imgur.com/Fww94l9.png" group-title="Colombia",Caracol HD 2
 http://181.225.96.102:8000/play/a08v/index.m3u8
+#EXTINF:-1 tvg-id="RCN hd.co" tvg-name="RCN hd" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia",RCN HD
+http://181.225.96.102:8000/play/a09e/index.m3u8
