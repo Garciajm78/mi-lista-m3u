@@ -72,6 +72,8 @@ http://181.225.96.102:8000/play/a08v/index.m3u8
 #EXTINF:-1 tvg-id="RCN hd.co" tvg-name="RCN hd" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia",RCN HD
 http://181.225.96.102:8000/play/a09e/index.m3u8
 #EXTINF:-1 tvg-id="Global hd.pe" tvg-name="Global hd" tvg-logo="https://cdn.imgchest.com/files/6ac8d59e408f.png" group-title="Peru",Global HD
-https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9saXZlLWV2ZzcudHYzNjAuYml0ZWwuY29tLnBlL2JpdGVsL2dsb2JhbF9hYnIvcGxheWxpc3QubTN1OA&t=8158786a6a8b738b
-#EXTINF:-1 tvg-id="Panamericana hd.pe" tvg-name="Panamericana hd" tvg-logo="https://i.postimg.cc/SsGjJ8xt/panamericana.jpg" group-title="Peru",Panamericana HD
-https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9jYWJsZXJlZC5pcHR2cGVydS50djoxOTM2L3RyYW5zY29kZXIvcGFuYW1lcmljYV9sb2NhbC5zdHJlYW0vY2h1bmtzLm0zdTg&t=8158786a6a8b738b
+http://181.224.255.210:8001/play/a0sz/index.m3u8
+#EXTINF:-1 tvg-id="Panamericana hd.pe" tvg-name="Panamericana hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png" group-title="Peru",Panamericana HD
+http://181.224.255.210:8001/play/a0s5/index.m3u8
+#EXTINF:-1 tvg-id="Telelima hd.pe" tvg-name="Telelima hd" tvg-logo="https://i.postimg.cc/tJG1WSw-8/teleli.jpg" group-title="Peru",Telelima HD 2
+http://181.224.255.210:8001/play/a0rp/index.m3u8
