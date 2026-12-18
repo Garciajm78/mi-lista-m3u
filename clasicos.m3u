@@ -77,5 +77,5 @@ http://181.224.255.210:8001/play/a0sz/index.m3u8
 http://181.224.255.210:8001/play/a0s5/index.m3u8
 #EXTINF:-1 tvg-id="Telelima hd.pe" tvg-name="Telelima hd" tvg-logo="http://telelima.pe/img/logo.png" group-title="Peru",Telelima HD 2
 http://181.224.255.210:8001/play/a0rp/index.m3u8
-#EXTINF:-1 tvg-id="Univision hd.mx" tvg-name="Univision hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="Mexico",Univision HD
+#EXTINF:-1 tvg-id="Univision hd.mx" tvg-name="Univision hd" tvg-logo="https://1000logos.net/wp-content/uploads/2023/09/Univision-Emblem.png" group-title="Mexico",Univision HD
 http://138.59.177.78:9999/play/a0ne/index.m3u8
