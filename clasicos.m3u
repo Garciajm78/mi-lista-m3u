@@ -23,7 +23,7 @@ https://5eaccbab48461.streamlock.net:1936/8076/8076/chunklist_w104440100.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
 #EXTINF:-1 tvg-id="Eltrece.Ar" tvg-name="eltrece" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="Argentina",eltrece
 https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1 tvg-id="Telelima.pe" tvg-name="Telelima HD" tvg-logo="https://i.postimg.cc/tJG1WSw-8/teleli.jpg" group-title="Peru",Telelima HD
+#EXTINF:-1 tvg-id="Telelima.pe" tvg-name="Telelima HD" tvg-logo="" group-title="Peru",Telelima HD
 https://live.telelima.net/web/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Rts.ec" tvg-name="RTS HD" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="Ecuador",RTS HD
 https://ddycmnicl95kp.cloudfront.net/live/8v2lejdra382/master.m3u8
@@ -75,5 +75,5 @@ http://181.225.96.102:8000/play/a09e/index.m3u8
 http://181.224.255.210:8001/play/a0sz/index.m3u8
 #EXTINF:-1 tvg-id="Panamericana hd.pe" tvg-name="Panamericana hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png" group-title="Peru",Panamericana HD
 http://181.224.255.210:8001/play/a0s5/index.m3u8
-#EXTINF:-1 tvg-id="Telelima hd.pe" tvg-name="Telelima hd" tvg-logo="https://telelima.pe/img/logo.png" group-title="Peru",Telelima HD 2
+#EXTINF:-1 tvg-id="Telelima hd.pe" tvg-name="Telelima hd" tvg-logo="" group-title="Peru",Telelima HD 2
 http://181.224.255.210:8001/play/a0rp/index.m3u8
